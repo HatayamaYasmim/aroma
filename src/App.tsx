@@ -1,10 +1,21 @@
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { Header } from './components/Header'
+import { Home } from './pages/Home'
+import { Checkout } from './pages/Checkout'
+
 function App() {
   return (
-    <main className="min-h-screen flex items-center justify-center bg-[#F5EFE5]">
-      <h1 className="text-5xl font-bold text-[#38251C]">
-        Aroma
-      </h1>
-    </main>
+    <BrowserRouter>
+      <Header />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route
+          path="/checkout/:productId"
+          element={<Checkout />}
+        />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
