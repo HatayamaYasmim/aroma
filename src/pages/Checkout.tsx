@@ -1,6 +1,8 @@
 import { Link, useParams } from 'react-router-dom'
+import { ArrowLeft } from 'lucide-react'
+
 import { products } from '../features/catalog/products'
-import { formatCurrency } from '../utils/currency'
+import { CheckoutForm } from '../features/checkout/CheckoutForm'
 
 export function Checkout() {
   const { productId } = useParams()
@@ -11,9 +13,12 @@ export function Checkout() {
 
   if (!product) {
     return (
-      <main className="p-8">
-        <h1>Produto não encontrado</h1>
-        <Link to="/" className="underline">
+      <main className="mx-auto max-w-7xl px-6 py-12">
+        <h1 className="text-2xl font-bold">
+          Produto não encontrado
+        </h1>
+
+        <Link to="/" className="mt-4 inline-block underline">
           Voltar ao catálogo
         </Link>
       </main>
@@ -21,18 +26,24 @@ export function Checkout() {
   }
 
   return (
-    <main className="mx-auto max-w-7xl px-6 py-12">
-      <Link to="/" className="text-sm underline">
+    <main className="mx-auto max-w-7xl px-6 py-10 md:py-12">
+      <Link
+        to="/"
+        className="mb-6 inline-flex items-center gap-2 text-sm hover:underline"
+      >
+        <ArrowLeft size={16} aria-hidden="true" />
         Voltar ao catálogo
       </Link>
 
-      <h1 className="mt-6 text-3xl font-bold">Checkout</h1>
+      <h1 className="text-3xl font-bold md:text-4xl">
+        Finalizar pedido
+      </h1>
 
-      <p className="mt-4">{product.name}</p>
+      <p className="mt-2 mb-8 text-stone-600">
+        Confira seu pedido e preencha os dados para continuar.
+      </p>
 
-      <strong>
-        {formatCurrency(product.priceInCents)}
-      </strong>
+      <CheckoutForm key={product.id} product={product} />
     </main>
   )
 }
