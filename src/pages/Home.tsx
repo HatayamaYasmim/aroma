@@ -5,13 +5,26 @@ import { ProductCard } from "../features/catalog/ProductCard";
 export function Home() {
   return (
     <main>
-      <section className="bg-[#38251C] px-6 py-16 text-[#F5EFE5] md:py-24">
+      <section className="relative isolate overflow-hidden bg-[#38251C] px-6 py-16 text-[#F5EFE5] md:py-24">
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-cover bg-right bg-no-repeat"
+          style={{
+            backgroundImage: "url('/images/coffee-beans.jpg')",
+          }}
+        />
+
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-[#38251C]/75 md:bg-transparent md:bg-linear-to-r md:from-[#38251C]/95 md:via-[#38251C]/70 md:to-transparent"
+        />
+
         <div className="mx-auto max-w-7xl">
           <h1 className="max-w-3xl font-serif text-5xl leading-tight md:text-7xl">
             Seu dia começa com um bom café.
           </h1>
 
-          <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#F5EFE5]/80">
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#F5EFE5]/90">
             Descubra novos aromas e sabores em nossa seleção de cafés especiais.
           </p>
 
