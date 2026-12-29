@@ -192,12 +192,20 @@ export function CheckoutForm({
       <aside className="space-y-5 rounded-2xl bg-white p-6 shadow-sm">
         <h2 className="text-xl font-semibold">Resumo do pedido</h2>
 
-        <div>
-          <p className="font-medium">{product.name}</p>
+        <div className="flex items-center gap-4">
+          <img
+            src={product.image}
+            alt={`Embalagem do café ${product.name}`}
+            className="h-20 w-20 rounded-lg object-cover"
+          />
 
-          <p className="text-sm text-stone-600">
-            {product.weight} · {product.intensity}
-          </p>
+          <div>
+            <p className="font-medium">{product.name}</p>
+
+            <p className="text-sm text-stone-600">
+              {product.weight} · {product.intensity}
+            </p>
+          </div>
         </div>
 
         <div className="space-y-2">

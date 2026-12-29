@@ -5,6 +5,7 @@ export interface Product {
   priceInCents: number
   intensity: string
   weight: string
+  image: string
 }
 
 export const products: Product[] = [
@@ -15,6 +16,7 @@ export const products: Product[] = [
     priceInCents: 3490,
     intensity: 'Suave',
     weight: '250 g',
+    image: '/images/classico.png',
   },
   {
     id: 'intenso',
@@ -23,6 +25,7 @@ export const products: Product[] = [
     priceInCents: 4290,
     intensity: 'Intenso',
     weight: '250 g',
+    image: '/images/intenso.png',
   },
   {
     id: 'especial',
@@ -31,5 +34,6 @@ export const products: Product[] = [
     priceInCents: 5490,
     intensity: 'Moderado',
     weight: '250 g',
-  },
+    image: '/images/especial.png',
+  }
 ]
