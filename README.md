@@ -204,19 +204,7 @@ npm run preview
 
 ## Utilização de inteligência artificial
 
-Durante o desenvolvimento, foi utilizado o ChatGPT como ferramenta de suporte.
-
-A ferramenta auxiliou nas seguintes etapas:
-
-- Planejamento e definição da estrutura do projeto.
-- Organização da arquitetura front-end.
-- Construção de componentes e implementação do checkout.
-- Definição dos contratos e estados da gateway mock.
-- Elaboração dos testes automatizados.
-- Geração das imagens fictícias dos produtos e do banner da página inicial.
-- Revisão e documentação do projeto.
-
-O código foi implementado e revisado ao longo do desenvolvimento, com validações manuais no navegador, testes automatizados e correções dos problemas identificados durante a execução.
+O ChatGPT foi utilizado como ferramenta de apoio ao desenvolvimento, auxiliando no planejamento da arquitetura, na elaboração de trechos de código, na resolução de problemas, na criação de testes automatizados e na geração de imagens.
 
 ## Autora
 
